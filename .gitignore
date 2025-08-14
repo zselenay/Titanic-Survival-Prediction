@@ -1,0 +1,16 @@
+# Model weights (files to be uploaded should not be large)
+models/*
+
+#temporary data
+temp/
+*.tmp
+*.log
+
+#Python cache folders
+__pycache__/
+*.pyc 
+*.pyo 
+.ipynb_checkpoints/
+
+#Processed data (raw data is small, we will include it)
+data/processed/*
