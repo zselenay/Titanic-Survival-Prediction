@@ -1,4 +1,4 @@
-# Titanic Survival Prediction 🚢
+# Titanic Survival Prediction 
 
 ## Overview
 This project predicts passenger survival on the Titanic using the **Kaggle Titanic: Machine Learning from Disaster** dataset.  
